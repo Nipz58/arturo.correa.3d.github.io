@@ -71,7 +71,7 @@ $("#grid").append(...TRABAJOS.map((t, i) => work(t, i === 0)));
 
 function setLang() {
   document.documentElement.lang = lang;
-  document.title = lang === "es" ? "Arturo Correa, generalista 3D" : "Arturo Correa, 3D generalist";
+  document.title = lang === "es" ? "Arturo Correa, artista 3D" : "Arturo Correa, 3D Artist";
   fixed.forEach((f) => { f.n.textContent = f[lang]; });
   relabel.forEach((f) => f());
   $(".lang").textContent = lang === "es" ? "English" : "Español";
