@@ -79,6 +79,8 @@ function setLang() {
   $("#xp").replaceChildren(...EXPERIENCIA.map((x) =>
     el("div", {}, el("dt", { textContent: x.fecha[lang] }), el("dd", {}, el("h3", { textContent: x.titulo }), el("p", { textContent: x.texto[lang] })))));
 }
+// Los enlaces a otras webs se abren en una pestaña nueva.
+document.querySelectorAll('a[href^="https://"]').forEach((a) => { a.target = "_blank"; a.rel = "noopener"; });
 $(".lang").onclick = () => { lang = lang === "es" ? "en" : "es"; setLang(); };
 setLang();
 
