@@ -38,7 +38,7 @@ function work(t, first) {
     text.append(p);
   }
   const links = el("p", { className: "links" }, el("a", { href: "https://www.artstation.com/artwork/" + t.artstation, textContent: "ArtStation" }));
-  if (t.video) links.append(el("a", { href: t.video, textContent: "Video" }));
+  if (t.video) links.append(el("a", { href: t.video, className: "play", textContent: "Video" }));
   text.append(links);
   const caption = el("div", { className: "caption" }, text);
 

@@ -52,6 +52,9 @@ main>#work{padding-top:0}
 .caption p{color:var(--soft)}
 .links{display:flex;flex-wrap:wrap;gap:0 1.2rem}
 
+.play{display:inline-flex;align-items:center;gap:.45rem;color:#fff}
+.play::before{content:"";width:.7rem;height:.8rem;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%)}
+
 /* Botón para pasar al siguiente render del mismo trabajo */
 .next{flex:none;display:flex;align-items:center;gap:.55rem;min-height:2.75rem;margin-top:-.6rem;color:var(--soft);white-space:nowrap}
 .next:hover{color:#fff}
