@@ -12,7 +12,7 @@ a:hover{text-decoration-color:currentColor}
 button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}
 :focus-visible{outline:2px solid #fff;outline-offset:3px}
 /* El ancho depende del alto de la ventana para que cada imagen quepa entera. */
-header,main{max-width:max(44rem,125vh);margin-inline:auto}
+header,main{max-width:max(44rem,138vh);margin-inline:auto}
 section{padding-top:clamp(4.5rem,9vw,8rem)}
 
 header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:.75rem 3rem;padding-block:1.5rem}
