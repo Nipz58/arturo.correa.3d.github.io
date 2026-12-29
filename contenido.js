@@ -5,7 +5,7 @@
 //   foco: opcional, qué parte se ve si la imagen se recorta ("50% 25%" es más arriba del centro)
 //   mosaico: true las enseña todas juntas, sin botón
 //   credito: opcional, para el autor del concept
-// El primer trabajo es el que abre la web. Las imágenes se cargan de ArtStation.
+// Las imágenes se cargan de ArtStation.
 const A = "https://cdna.artstation.com/p/assets/";
 const B = "https://cdnb.artstation.com/p/assets/";
 

@@ -67,8 +67,7 @@ function work(t, first) {
   return card;
 }
 
-$("#cover").append(work(TRABAJOS[0], true));
-$("#grid").append(...TRABAJOS.slice(1).map((t) => work(t)));
+$("#grid").append(...TRABAJOS.map((t, i) => work(t, i === 0)));
 
 function setLang() {
   document.documentElement.lang = lang;
@@ -82,3 +81,31 @@ function setLang() {
 }
 $(".lang").onclick = () => { lang = lang === "es" ? "en" : "es"; setLang(); };
 setLang();
+
+// Al bajar, el nombre de la intro sube y encoge hasta encajar en la barra, y el menú marca la sección actual.
+const big = $("h1");
+const small = $(".id strong");
+const still = matchMedia("(prefers-reduced-motion: reduce)");
+const navLinks = [...document.querySelectorAll("nav a")];
+const sections = navLinks.map((a) => $(a.hash));
+let from, to;
+function measure() {
+  big.style.transform = "none";
+  const b = big.getBoundingClientRect();
+  const s = small.getBoundingClientRect();
+  from = { x: b.left, y: b.top + scrollY, h: b.height };
+  to = { x: s.left, y: s.top, h: s.height };
+  follow();
+}
+function follow() {
+  const p = Math.min(1, Math.max(0, scrollY / (from.y - to.y)));
+  document.documentElement.classList.toggle("docked", p === 1);
+  if (!still.matches) big.style.transform = `translateX(${(to.x - from.x) * p}px) scale(${1 + (to.h / from.h - 1) * p})`;
+  const end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+  const now = end ? sections.length - 1 : sections.findLastIndex((n) => n.getBoundingClientRect().top < innerHeight * 0.4);
+  navLinks.forEach((a, i) => (i === now ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current")));
+}
+addEventListener("scroll", follow, { passive: true });
+addEventListener("resize", measure);
+document.fonts.ready.then(measure);
+measure();

@@ -11,27 +11,35 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <header>
-  <div>
-    <h1>Arturo Correa</h1>
-    <p data-es="Generalista 3D especializado en iluminación, Barcelona">3D generalist specialized in lighting, Barcelona</p>
-  </div>
-  <nav>
-    <a href="#work" data-es="Trabajos">Work</a>
-    <a href="#experience" data-es="Experiencia">Experience</a>
-    <a class="strong" href="#contact" data-es="Contacto">Contact</a>
+  <div class="bar">
+    <a class="id" href="#top"><strong>Arturo Correa</strong> <span data-es="Generalista 3D especializado en iluminación, Barcelona">3D generalist specialized in lighting, Barcelona</span></a>
+    <nav>
+      <a href="#work" data-es="Trabajos">Work</a>
+      <a href="#experience" data-es="Experiencia">Experience</a>
+      <a href="#contact" data-es="Contacto">Contact</a>
+    </nav>
     <button class="lang" type="button" lang="es">Español</button>
-  </nav>
+  </div>
 </header>
 
-<main>
-  <div id="cover"></div>
+<main id="top">
+  <section class="intro">
+    <h1>Arturo Correa</h1>
+    <p class="what" data-es="Generalista 3D especializado en iluminación, Barcelona">3D generalist specialized in lighting, Barcelona</p>
+    <p class="mail"><a href="mailto:arturo.correa.3d@gmail.com">arturo.correa.3d@gmail.com</a></p>
+    <p class="links">
+      <a href="https://www.artstation.com/arturo__3d">ArtStation</a>
+      <a href="https://www.linkedin.com/in/arturo-correa-lalayan/">LinkedIn</a>
+    </p>
+    <a class="cue" href="#work"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg><span data-es="Ver mis trabajos">See my work</span></a>
+  </section>
 
   <section id="work">
-    <h2 data-es="Trabajos">Work</h2>
+    <h2 class="hidden" data-es="Trabajos">Work</h2>
     <div class="grid" id="grid"></div>
     <noscript><p><a href="https://www.artstation.com/arturo__3d">ArtStation</a></p></noscript>
   </section>
@@ -53,7 +61,7 @@
 
 <dialog id="viewer"><button type="button" data-es="Cerrar">Close</button><img alt=""></dialog>
 
-<script src="contenido.js"></script>
-<script src="script.js"></script>
+<script src="contenido.js?v=6"></script>
+<script src="script.js?v=6"></script>
 </body>
 </html>
