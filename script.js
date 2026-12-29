@@ -63,6 +63,7 @@ function work(t, first) {
   const card = el("article", { className: "work" }, shots, caption);
   card.style.setProperty("--span", t.ancho);
   card.style.setProperty("--ratio", t.proporcion);
+  if (t.foco) card.style.setProperty("--foco", t.foco);
   return card;
 }
 

@@ -2,6 +2,7 @@
 // Para añadir un trabajo, copia un bloque de TRABAJOS y cambia sus datos.
 //   ancho: columnas que ocupa, de 1 a 12     proporcion: ancho / alto de la imagen
 //   imagenes: si hay más de una, sale el botón para pasar de una a otra
+//   foco: opcional, qué parte se ve si la imagen se recorta ("50% 25%" es más arriba del centro)
 //   mosaico: true las enseña todas juntas, sin botón
 //   credito: opcional, para el autor del concept
 // El primer trabajo es el que abre la web. Las imágenes se cargan de ArtStation.
@@ -27,7 +28,7 @@ const TRABAJOS = [
     ],
   },
   {
-    titulo: "Pritt", ancho: 7, proporcion: "1/1",
+    titulo: "Pritt", ancho: 7, proporcion: "10/9",
     artstation: "rlJnVO",
     imagenes: [
       { nombre: { en: "Final render", es: "Render final" }, src: A + "images/images/084/359/428/large/arturo-correa-arturocorrea-prittglue-render.jpg" },
@@ -35,12 +36,12 @@ const TRABAJOS = [
     ],
   },
   {
-    titulo: "Grolsch", ancho: 5, proporcion: "5/7",
+    titulo: "Grolsch", ancho: 5, proporcion: "7/9",
     artstation: "1x9AA3",
     imagenes: [{ src: B + "images/images/073/881/883/large/arturo-correa-sin-titulo-1.jpg" }],
   },
   {
-    titulo: "Robot Repair", ancho: 6, proporcion: "4/5",
+    titulo: "Robot Repair", ancho: 6, proporcion: "8/9",
     credito: { en: "Concept by Daniel Troya", es: "Concept de Daniel Troya" },
     artstation: "NqB3qd",
     imagenes: [
@@ -50,7 +51,7 @@ const TRABAJOS = [
     ],
   },
   {
-    titulo: "Ariane 6", ancho: 6, proporcion: "4/5",
+    titulo: "Ariane 6", ancho: 6, proporcion: "8/9", foco: "50% 25%",
     credito: { en: "Original illustration by Sylvain Sarrailh", es: "Ilustración original de Sylvain Sarrailh" },
     artstation: "8Bxomm",
     imagenes: [{ src: B + "images/images/095/474/297/large/arturo-correa-ariane6-downscaled.webp" }],
@@ -79,12 +80,12 @@ const TRABAJOS = [
     ],
   },
   {
-    titulo: "Eco brutalist patio", ancho: 7, proporcion: "1/1",
+    titulo: "Eco brutalist patio", ancho: 7, proporcion: "10/9",
     artstation: "29Br6Y",
     imagenes: [{ src: A + "images/images/061/538/348/large/arturo-correa-render.jpg" }],
   },
   {
-    titulo: "Archviz", ancho: 5, proporcion: "5/7",
+    titulo: "Archviz", ancho: 5, proporcion: "7/9",
     artstation: "EzgGL8",
     imagenes: [
       { nombre: { en: "Day", es: "Día" }, src: B + "images/images/087/130/941/large/arturo-correa-correaarturo-daylight-archviz-vertical.jpg" },
